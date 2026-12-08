@@ -20,12 +20,11 @@ The stable channel is published through `version.json`. The separate `developmen
 
 ## Automated publishing from the private repository
 
-The private repository contains a manually triggered GitHub Actions workflow at `.github/workflows/publish-update.yml`. It builds a release APK using the existing permanent signing secrets, verifies the APK signature, creates a release here, calculates SHA-256, and only then changes `version.json` to `published`.
-
-Before using it, add a repository Actions secret named `MISSCAL_UPDATE_TOKEN` in `MChat-Android/MissCal`. The token must belong to an account that can write Contents and Releases in `MChat-Android/MissCal-Update`. Keep the existing signing secrets private and unchanged.
-
-Run **Publish MissCal In-App Update** manually from the Actions tab in the private repository. Supply a version code greater than the installed app's version code and a semantic version name. Publishing is deliberately manual; normal source commits do not publish a public release.
-
+The private MissCal source repository owns the publishing workflows:
+- A verified push to `main` can publish the next stable release and update `version.json`.
+- A successful verification build for the trusted development pull request can publish a signed prerelease and update only `development.json`.
+- Both workflows verify the APK signature against the currently published stable APK and calculate SHA-256 before changing update metadata.
+- The private repository uses protected Actions secrets for the permanent signing key and update-repository write token. These values must never be copied into this public repository or the APK.
 
 ## Development channel
 - `version.json` remains the stable production channel and is never overwritten by development builds.
