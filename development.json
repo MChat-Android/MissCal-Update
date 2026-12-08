@@ -1,9 +1,9 @@
 {
-  "versionCode": 41,
-  "versionName": "1.0.33-dev.9",
-  "apkUrl": "https://api.github.com/repos/MChat-Android/MissCal-Update/releases/assets/849604821",
-  "sha256": "14397340d87950af1e8ff652bd1f564678ecbdf03ad5b1a4feba1896412624de",
-  "releaseNotesUrl": "https://github.com/MChat-Android/MissCal-Update/releases/tag/v1.0.33-dev.9",
+  "versionCode": 42,
+  "versionName": "1.0.34-dev.1",
+  "apkUrl": "https://api.github.com/repos/MChat-Android/MissCal-Update/releases/assets/849660903",
+  "sha256": "53157bd51a964aeb1ba316321d0355f8fc7b6126f0f961595d84554330e8eb52",
+  "releaseNotesUrl": "https://github.com/MChat-Android/MissCal-Update/releases/tag/v1.0.34-dev.1",
   "minimumSupportedVersionCode": 2,
   "channel": "development",
   "status": "published"
