@@ -1,9 +1,9 @@
 {
   "versionCode": 1069,
   "versionName": "1.0.108",
-  "apkUrl": "https://api.github.com/repos/MChat-Android/MissCal-Update/releases/assets/872830482",
+  "apkUrl": "https://api.github.com/repos/misscalapk-lang/MissCal-Update/releases/assets/872830482",
   "sha256": "373df6c0fd9723ea0d84f6ae0888a252247c00bcafdf903a67d4984972c4e754",
-  "releaseNotesUrl": "https://github.com/MChat-Android/MissCal-Update/releases/tag/v1.0.108",
+  "releaseNotesUrl": "https://github.com/misscalapk-lang/MissCal-Update/releases/tag/v1.0.108",
   "minimumSupportedVersionCode": 2,
   "channel": "stable",
   "status": "published",
